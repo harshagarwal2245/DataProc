@@ -1,10 +1,10 @@
-# dataproc
+# DataProcessor
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/yourusername/dataproc/ci.yml?branch=main)](https://github.com/yourusername/dataproc/actions)
+[![Build Status](https://img.shields.io/github/actions/workflow/status/harshagarwal2245/DataProc/ci.yml?branch=main)](https://github.com/harshagarwal2245/DataProc/actions)
 [![Rust Version](https://img.shields.io/badge/rust-stable-blue)](https://www.rust-lang.org/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-**dataproc** is a modular data processing framework in Rust that demonstrates the use of **Strategy** and **Dependency Inversion** design patterns. It supports CSV, JSON, and plain text files, providing a unified interface to parse and process data files into structured `Record` objects.
+**DataProcessor** is a modular data processing framework in Rust that demonstrates the use of **Strategy** and **Dependency Inversion** design patterns. It supports CSV, JSON, and plain text files, providing a unified interface to parse and process data files into structured `Record` objects.
 
 ---
 
@@ -12,7 +12,7 @@
 
 Modern applications often need to process data from multiple file formats (CSV, JSON, plain text, etc.). Writing separate parsing logic for each format leads to **code duplication**, tight coupling, and difficulty in extending functionality.  
 
-**dataproc** solves this by providing:  
+**DataProcessor** solves this by providing:  
 
 - A **unified interface** to process multiple file formats.  
 - A **modular architecture** that makes it easy to add new parsers without changing core processing logic.  
@@ -39,8 +39,8 @@ High-level modules (e.g., `Processor`) **depend on abstractions** (`Parser` trai
 ---
 
 ## Architecture 
-![dataproc Component Diagram](docs/componentdiag.png)
-![dataproc Sequence Diagram](docs/sequencediag.png)
+![dataproc Component Diagram](doc/componentdiag.png)
+![dataproc Sequence Diagram](doc/sequencediag.png)
 ---
 
 ## **Features**
