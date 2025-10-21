@@ -1,6 +1,6 @@
 # DataProcessor
 
-[![Build Status](https://img.shields.io/github/actions/workflow/status/harshagarwal2245/DataProc/ci.yml?branch=main)](https://github.com/harshagarwal2245/DataProc/actions)
+![Build](https://github.com/harshagarwal2245/DataProc/actions/workflows/actions.yml/badge.svg)
 [![Rust Version](https://img.shields.io/badge/rust-stable-blue)](https://www.rust-lang.org/)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
